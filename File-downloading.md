@@ -10,22 +10,22 @@ Example:
 
 ```java
 CurveGDX.fileDownloader.download(
-                "https://github.com/JVMFrog/curve-gdx/raw/master/README.md",
-                Gdx.files.external("CurveGDXExamples/README.md"),
-                new FileDownloader.ProgressListener() {
+                "https://github.com/JVMFrog/curve-gdx/raw/master/README.md", //File URL
+                Gdx.files.external("CurveGDXExamples/README.md"), //FileHandle 
+                new FileDownloader.ProgressListener() { //Listener interface
                     @Override
-                    public void update(int progress) {
-                        Gdx.app.log("FileDownloader", "File downloading: " + progress + "%");
+                    public void update(int progress) { //Called during downloading
+                        Gdx.app.log("FileDownloader", "File downloading: " + progress + "%"); //Print downloading progress
                     }
 
                     @Override
-                    public void done() {
-                        Gdx.app.log("FileDownloader", "File downloaded");
+                    public void done() { //Called after a successful download
+                        Gdx.app.log("FileDownloader", "File downloaded"); 
                     }
 
                     @Override
-                    public void failed(Throwable throwable) {
-                        Gdx.app.error("Error", "failed", throwable);
+                    public void failed(Throwable throwable) { //Called if failed
+                        Gdx.app.error("Error", "failed", throwable); 
                     }
                 }
         );
