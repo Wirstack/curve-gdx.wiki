@@ -32,4 +32,4 @@ CurveGDX.fileDownloader.download(
 ```
 Log:
 
-![image](/image/FileDownloaderLog.png)
+![image](https://raw.githubusercontent.com/wiki/JVMFrog/curve-gdx/image/FileDownloaderLog.png)
