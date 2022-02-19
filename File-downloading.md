@@ -6,7 +6,7 @@ CurveGDX.fileDownloader
 
 `FileDownloader` has method `download(String url, FileHandle downloadTo, ProgressListener progressListener)`
 
-Example:
+Example from [`Example.java`][ExampleJava] :
 
 ```java
 CurveGDX.fileDownloader.download(
@@ -33,3 +33,5 @@ CurveGDX.fileDownloader.download(
 **Log:**
 
 ![image](https://raw.githubusercontent.com/wiki/JVMFrog/curve-gdx/image/FileDownloaderLog.png)
+
+[ExampleJava]: https://github.com/JVMFrog/curve-gdx/blob/93424a33bf72959459fcf7d02d71e81770429ecd/examples/core/src/com/intkgc/curvelibexample/Example.java#L33-L52
