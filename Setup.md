@@ -47,3 +47,22 @@ project(":desktop") {
     }
 }
 ```
+
+Then init `CurveGDX`
+
+In [`DesktopLauncher`][DesktopLauncherLink] add this:
+
+```java
+CurveGDX.init(new DesktopBackend());
+```
+
+In [`AndroidLauncher`][AndroidLauncherLink] add this:
+
+```java
+CurveGDX.init(new AndroidBackend(this));
+```
+P.S. `this` = Context 
+
+[AndroidLauncherLink]: https://github.com/JVMFrog/curve-gdx/blob/93424a33bf72959459fcf7d02d71e81770429ecd/examples/android/src/com/intkgc/androidexamples/AndroidLauncher.java#L15
+
+[DesktopLauncherLink]: https://github.com/JVMFrog/curve-gdx/blob/93424a33bf72959459fcf7d02d71e81770429ecd/examples/desktop/src/com/intkgc/curvelibexample/desktop/DesktopLauncher.java#L12
