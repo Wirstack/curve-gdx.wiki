@@ -30,6 +30,6 @@ CurveGDX.fileDownloader.download(
                 }
         );
 ```
-Log:
+**Log:**
 
 ![image](https://raw.githubusercontent.com/wiki/JVMFrog/curve-gdx/image/FileDownloaderLog.png)
