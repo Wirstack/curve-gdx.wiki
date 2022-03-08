@@ -15,7 +15,7 @@ allprojects {
     ext {
         //...
         curvegdx = 'com.github.JVMFrog.curve-gdx'
-        curvegdxVersion = 'VERSION'
+        curvegdxVersion = 'replace_with_the_last_version'
     }
 }
 ```
