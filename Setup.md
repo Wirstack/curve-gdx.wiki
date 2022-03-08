@@ -19,6 +19,7 @@ allprojects {
     }
 }
 ```
+`replace_with_the_last_version`: [![](https://jitpack.io/v/JVMFrog/curve-gdx.svg)](https://jitpack.io/#JVMFrog/curve-gdx)
 
 Add the dependency to modules:
 
